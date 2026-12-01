@@ -116,7 +116,7 @@
                 </button>
 
                 <div class="profile">
-                    <div class="profile-avatar">JS</div>
+                    <div class="profile-avatar">{{ patient["name"][0] | upper }}</div>
                     <div class="profile-info">
                         <strong>{{ patient["name"] }}</strong>
                         <small>Patient</small>
@@ -279,7 +279,7 @@
                     <p>Your personal health information</p>
                 </div>
 
-                <a href="#" class="view-all">View Profile →</a>
+                
             </div>
 
             <div class="health-grid">
