@@ -80,10 +80,6 @@
             <p class="menu-title">ACCOUNT</p>
 
             <a href="#" class="menu-item">
-                <span>♙</span> My Profile
-            </a>
-
-            <a href="#" class="menu-item">
                 <span>⚙</span> Settings
             </a>
 
@@ -108,7 +104,7 @@
           </div>
           <div class="topbar-right">
               <div class="profile">
-                  <div class="profile-avatar">{{ patient["name"][0] }}</div>
+                  <div class="profile-avatar">{{ patient["name"][0] | upper }}</div>
                   <div class="profile-info">
                       <strong>{{ patient["name"] }}</strong>
                       <small>Patient</small>
